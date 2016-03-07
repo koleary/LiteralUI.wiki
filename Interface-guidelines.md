@@ -1,4 +1,6 @@
-###The following are some user interface guidelines. Feel free to add, edit or re-organize. So far there's not a lot of structure.
+###Draft user interface guidelines.
+
+Feel free to add, edit or re-organize. So far there's not a lot of structure.
 
 The user should be given a clear and prominent “point of entry” to an editing mode that is distinct from the viewing mode. Principle 1
 
