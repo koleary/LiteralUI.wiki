@@ -40,19 +40,19 @@ The implied concept of NUI is about 'mimicking' a natural human behaviour/respon
 * Embed the social experience in the NUI: Many NUI instances will be enacted with people in close proximity to other people, and with simultaneous multi-touch enabled the opportunity is to design for social interaction. For example, sharing content on a large touchscreen in a cafe could allow partners to share separate digital magazine pages with a simple 'flick' of a page towards the other person sitting on the opposite side of the table.
 
 From Rachel Hinman
-###Principle of Performance Aesthetics 
+### Principle of Performance Aesthetics 
 * Unlike GUI experiences that focus on and privilege accomplishment and task completion, NUI experiences focus on the joy of doing. NUI experiences should be like an ocean voyage, the pleasure comes from the interaction, not the accomplishment. 
-###Principle of Direct Manipulation
+### Principle of Direct Manipulation
 * Unlike GUI interfaces, which are enabled by indirect manipulation through a keyboard and mouse, natural user interfaces enable users to interact directly with information objects. Touch screens and gestural interaction functionality enable users to feel like they are physically touching and manipulating information with their fingertips. Instead of what you see is what you get, successful NUI interfaces embody the principle of what you do is what you get.
-###Principle of Scaffolding
+### Principle of Scaffolding
 * Successful natural user interfaces feel intuitive and joyful to use. Information objects in a NUI behave in a manner that users intuitively expect. Unlike a successful GUI in which many options and commands are presented all at once and depicted with very subtle hierarchy and visual emphasis, a successful NUI contains fewer options with interaction scaffolding. Scaffolding is strong cue or guide that sets a user’s expectation by giving them an indication of how the interaction will unfold. Good NUIs supports users as they engage with the system and unfold or reveal themselves through actions in a natural. 
-###Principle of Contextual Environments
+### Principle of Contextual Environments
 * One of the great things about natural user interfaces is that they are dynamic and can locate themselves in space and time. Unlike GUIs that will present a user with the same set of options regardless of the context it is in, NUIs are responsive to the environment and suggests what the next interaction should be. (example google maps on an iphone)
-###Principle of the Super Real
+### Principle of the Super Real
 * Unlike GUIs that contain information in a cascading series of windows that resemble sheets of paper, successful NUIs extend objects in a logical way into the world of magic. With features like stretch to zoom, the UI elements of NUIs not only look real, we perceive them to be super real as their character can change in a way that is almost magical.
-###Principle of Social Interaction 
+### Principle of Social Interaction 
 * Unlike GUIs that are highly visual and often require a great deal of cognitive focus to use, NUIs are simpler and require less cognitive investment. Instead of getting lost in a labyrinth of menu options, menus on NUIs are streamlined, enabling more opportunities for users to engage and interact with other users instead of the system’s interface. Unlike GUI laptops that are optimized for individual use, systems with larger NUI formats like the Microsoft Surface Table or tablets, like the iPad, lend themselves to social computing experiences. 
 * Principle of Spatial Representation
 * Unlike GUI systems, where an icon serves as visual representation of information, NUIs represent information as objects. In the world of successful natural user interfaces, a portion of an object often stands for the object itself. NUI objects are intelligent and have auras. 
-###Principle of Seamlessness
+### Principle of Seamlessness
 * GUIs require a keyboard and mouse for interaction with a computing systems. Touchscreens, sensors embedded in hardware, and the use of gesturral UIs allow NUI interactions to feel seamless for users because interactions are direct. There are fewer barriers between the user and information.
