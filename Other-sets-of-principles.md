@@ -1,3 +1,5 @@
+From here: https://www.quora.com/What-are-the-basic-principles-of-NUI-Natural-User-Interface-design
+
 From [Dan Saffer](https://www.quora.com/profile/Dan-Saffer)
 
 * Design for Fingers, not Cursors. Touch targets need to be much larger than for desktop: 8-10mm for tips, 10-14mm for finger pads.
